@@ -1,0 +1,2171 @@
+{
+  "videos": [
+    { 
+      "id": 1, 
+      "title": "React Tutorial for Beginners", 
+      "thumbnail": "https://img.youtube.com/vi/dGcsHMXbSOA/mqdefault.jpg", 
+      "views": "1.2M", 
+      "duration": "1:20:04", 
+      "channel": "Code Academy",
+      "channelIcon": "https://i.pravatar.cc/150?img=1",
+      "subscribers": "1.1M subscribers",
+      "url": "https://www.youtube.com/watch?v=SqcY0GlETPk",
+      "date": "2 years ago"
+    },
+    { 
+      "id": 2, 
+      "title": "JavaScript Crash Course", 
+      "thumbnail": "https://img.youtube.com/vi/hdI2bqOjy3c/mqdefault.jpg", 
+      "views": "3.4M", 
+      "duration": "45:10", 
+      "channel": "Programming Hero",
+      "channelIcon": "https://yt3.ggpht.com/ytc/AKedOLR-ProgrammingHero=s88-c-k-c0x00ffffff-no-rj",
+      "subscribers": "1.5M subscribers",
+      "url": "https://www.youtube.com/watch?v=hdI2bqOjy3c",
+      "date": "1 year ago"
+    },
+    { 
+      "id": 3, 
+      "title": "CSS Flexbox in 20 Minutes", 
+      "thumbnail": "https://img.youtube.com/vi/JJSoEo8JSnc/mqdefault.jpg", 
+      "views": "980K", 
+      "duration": "20:15", 
+      "channel": "Web Dev Simplified",
+      "channelIcon": "https://yt3.ggpht.com/ytc/AKedOLR-WebDevSimplified=s88-c-k-c0x00ffffff-no-rj",
+      "subscribers": "1.3M subscribers",
+      "url": "https://www.youtube.com/watch?v=JJSoEo8JSnc",
+      "date": "8 months ago"
+    },
+    { 
+      "id": 4, 
+      "title": "Build Netflix Clone with React", 
+      "thumbnail": "https://img.youtube.com/vi/XtMThy8QKqU/mqdefault.jpg", 
+      "views": "2.1M", 
+      "duration": "1:30:22", 
+      "channel": "Clever Programmer",
+      "channelIcon": "https://yt3.ggpht.com/ytc/AKedOLR-CleverProgrammer=s88-c-k-c0x00ffffff-no-rj",
+      "subscribers": "1.6M subscribers",
+      "url": "https://www.youtube.com/watch?v=XtMThy8QKqU",
+      "date": "10 months ago"
+    },
+    { 
+      "id": 5, 
+      "title": "Node.js Full Course", 
+      "thumbnail": "https://img.youtube.com/vi/Oe421EPjeBE/mqdefault.jpg", 
+      "views": "5.3M", 
+      "duration": "2:12:40", 
+      "channel": "FreeCodeCamp",
+      "channelIcon": "https://yt3.ggpht.com/ytc/AKedOLR-FreeCodeCamp=s88-c-k-c0x00ffffff-no-rj",
+      "subscribers": "9.2M subscribers",
+      "url": "https://www.youtube.com/watch?v=Oe421EPjeBE",
+      "date": "3 years ago"
+    },
+    { 
+      "id": 6, 
+      "title": "Tailwind CSS Tutorial", 
+      "thumbnail": "https://img.youtube.com/vi/UBOj6rqRUME/mqdefault.jpg", 
+      "views": "640K", 
+      "duration": "34:50", 
+      "channel": "Traversy Media",
+      "channelIcon": "https://yt3.ggpht.com/ytc/AKedOLR-TraversyMedia=s88-c-k-c0x00ffffff-no-rj",
+      "subscribers": "2.3M subscribers",
+      "url": "https://www.youtube.com/watch?v=UBOj6rqRUME",
+      "date": "1 year ago"
+    },
+    { 
+      "id": 7, 
+      "title": "Next.js 13 App Router Guide", 
+      "thumbnail": "https://img.youtube.com/vi/7J4iL1HDshQ/mqdefault.jpg", 
+      "views": "420K", 
+      "duration": "40:10", 
+      "channel": "Code Evolution",
+      "channelIcon": "https://yt3.ggpht.com/ytc/AKedOLR-CodeEvolution=s88-c-k-c0x00ffffff-no-rj",
+      "subscribers": "650K subscribers",
+      "url": "https://www.youtube.com/watch?v=7J4iL1HDshQ",
+      "date": "6 months ago"
+    },
+    { 
+      "id": 8, 
+      "title": "Learn Git in One Video", 
+      "thumbnail": "https://img.youtube.com/vi/8JJ101D3knE/mqdefault.jpg", 
+      "views": "2.8M", 
+      "duration": "33:40", 
+      "channel": "Tech with Tim",
+      "channelIcon": "https://yt3.ggpht.com/ytc/AKedOLR-TechWithTim=s88-c-k-c0x00ffffff-no-rj",
+      "subscribers": "800K subscribers",
+      "url": "https://www.youtube.com/watch?v=8JJ101D3knE",
+      "date": "4 years ago"
+    },
+    { 
+      "id": 9, 
+      "title": "MongoDB Crash Course", 
+      "thumbnail": "https://img.youtube.com/vi/ofme2o29ngU/mqdefault.jpg", 
+      "views": "870K", 
+      "duration": "28:25", 
+      "channel": "Net Ninja",
+      "channelIcon": "https://yt3.ggpht.com/ytc/AKedOLR-NetNinja=s88-c-k-c0x00ffffff-no-rj",
+      "subscribers": "1.2M subscribers",
+      "url": "https://www.youtube.com/watch?v=ofme2o29ngU",
+      "date": "2 years ago"
+    },
+    { 
+      "id": 10, 
+      "title": "Python Full Course", 
+      "thumbnail": "https://img.youtube.com/vi/_uQrJ0TkZlc/mqdefault.jpg", 
+      "views": "10M", 
+      "duration": "4:20:18", 
+      "channel": "Programming with Mosh",
+      "channelIcon": "https://yt3.ggpht.com/ytc/AKedOLR-ProgrammingWithMosh=s88-c-k-c0x00ffffff-no-rj",
+      "subscribers": "3.4M subscribers",
+      "url": "https://www.youtube.com/watch?v=_uQrJ0TkZlc",
+      "date": "5 years ago"
+    },
+    { 
+      "id": 11, 
+      "title": "How to Deploy React App", 
+      "thumbnail": "https://img.youtube.com/vi/2hR-uWjBAgw/mqdefault.jpg", 
+      "views": "310K", 
+      "duration": "16:05", 
+      "channel": "Fireship",
+      "url": "https://www.youtube.com/watch?v=2hR-uWjBAgw",
+      "date": "11 months ago"
+    },
+    { 
+      "id": 12, 
+      "title": "Redux Toolkit Crash Course", 
+      "thumbnail": "https://img.youtube.com/vi/9zySeP5vH9c/mqdefault.jpg", 
+      "views": "500K", 
+      "duration": "25:50", 
+      "channel": "Academind",
+      "url": "https://www.youtube.com/watch?v=9zySeP5vH9c",
+      "date": "1 year ago"
+    },
+    { 
+      "id": 13, 
+      "title": "TypeScript in 1 Hour", 
+      "thumbnail": "https://img.youtube.com/vi/BwuLxPH8IDs/mqdefault.jpg", 
+      "views": "1.5M", 
+      "duration": "1:05:45", 
+      "channel": "Traversy Media",
+      "url": "https://www.youtube.com/watch?v=BwuLxPH8IDs",
+      "date": "2 years ago"
+    },
+    {
+      "id": 14,
+      "title": "Express.js Crash Course",
+      "thumbnail": "https://img.youtube.com/vi/L72fhGm1tfE/mqdefault.jpg",
+      "views": "1.1M",
+      "duration": "1:15:40",
+      "channel": "Academind",
+      "url": "https://www.youtube.com/watch?v=L72fhGm1tfE",
+      "date": "3 years ago"
+    },
+    {
+      "id": 15,
+      "title": "React Hooks Explained",
+      "thumbnail": "https://img.youtube.com/vi/f687hBjwFcM/mqdefault.jpg",
+      "views": "950K",
+      "duration": "32:15",
+      "channel": "Programming with Mosh",
+      "url": "https://www.youtube.com/watch?v=f687hBjwFcM",
+      "date": "2 years ago"
+    },
+    {
+      "id": 16,
+      "title": "GraphQL Full Course",
+      "thumbnail": "https://img.youtube.com/vi/eIQh02xuVw4/mqdefault.jpg",
+      "views": "720K",
+      "duration": "2:05:30",
+      "channel": "FreeCodeCamp",
+      "url": "https://www.youtube.com/watch?v=eIQh02xuVw4",
+      "date": "1 year ago"
+    },
+    {
+      "id": 17,
+      "title": "Django for Beginners",
+      "thumbnail": "https://img.youtube.com/vi/F5mRW0jo-U4/mqdefault.jpg",
+      "views": "1.8M",
+      "duration": "1:45:00",
+      "channel": "Programming with Mosh",
+      "url": "https://www.youtube.com/watch?v=F5mRW0jo-U4",
+      "date": "3 years ago"
+    },
+    {
+      "id": 18,
+      "title": "C++ in 1 Hour",
+      "thumbnail": "https://img.youtube.com/vi/ZzaPdXTrSb8/mqdefault.jpg",
+      "views": "3.2M",
+      "duration": "58:40",
+      "channel": "ProgrammingKnowledge",
+      "url": "https://www.youtube.com/watch?v=ZzaPdXTrSb8",
+      "date": "4 years ago"
+    },
+    {
+      "id": 19,
+      "title": "Learn Rust Programming",
+      "thumbnail": "https://img.youtube.com/vi/zF34dRivLOw/mqdefault.jpg",
+      "views": "620K",
+      "duration": "1:10:00",
+      "channel": "Traversy Media",
+      "url": "https://www.youtube.com/watch?v=zF34dRivLOw",
+      "date": "2 years ago"
+    },
+    {
+      "id": 20,
+      "title": "React Native Tutorial",
+      "thumbnail": "https://img.youtube.com/vi/0-S5a0eXPoc/mqdefault.jpg",
+      "views": "2.6M",
+      "duration": "1:50:12",
+      "channel": "Academind",
+      "url": "https://www.youtube.com/watch?v=0-S5a0eXPoc",
+      "date": "3 years ago"
+    },
+    {
+      "id": 21,
+      "title": "SQL Full Course",
+      "thumbnail": "https://img.youtube.com/vi/HXV3zeQKqGY/mqdefault.jpg",
+      "views": "7.5M",
+      "duration": "4:32:10",
+      "channel": "FreeCodeCamp",
+      "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+      "date": "5 years ago"
+    },
+    {
+      "id": 22,
+      "title": "PHP Tutorial for Beginners",
+      "thumbnail": "https://img.youtube.com/vi/OK_JCtrrv-c/mqdefault.jpg",
+      "views": "2.2M",
+      "duration": "3:00:15",
+      "channel": "The Net Ninja",
+      "url": "https://www.youtube.com/watch?v=OK_JCtrrv-c",
+      "date": "4 years ago"
+    },
+    {
+      "id": 23,
+      "title": "Kotlin Crash Course",
+      "thumbnail": "https://img.youtube.com/vi/F9UC9DY-vIU/mqdefault.jpg",
+      "views": "540K",
+      "duration": "1:12:40",
+      "channel": "Tech with Tim",
+      "url": "https://www.youtube.com/watch?v=F9UC9DY-vIU",
+      "date": "2 years ago"
+    },
+    {
+      "id": 24,
+      "title": "Machine Learning Full Course",
+      "thumbnail": "https://img.youtube.com/vi/GwIo3gDZCVQ/mqdefault.jpg",
+      "views": "3.9M",
+      "duration": "6:20:12",
+      "channel": "FreeCodeCamp",
+      "url": "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
+      "date": "3 years ago"
+    },
+    {
+      "id": 25,
+      "title": "Go Programming Language Tutorial",
+      "thumbnail": "https://img.youtube.com/vi/YS4e4q9oBaU/mqdefault.jpg",
+      "views": "2.4M",
+      "duration": "1:45:32",
+      "channel": "Tech with Tim",
+      "url": "https://www.youtube.com/watch?v=YS4e4q9oBaU",
+      "date": "2 years ago"
+    },
+    {
+      "id": 26,
+      "title": "Flutter Crash Course",
+      "thumbnail": "https://img.youtube.com/vi/x0uinJvhNxI/mqdefault.jpg",
+      "views": "1.9M",
+      "duration": "2:00:10",
+      "channel": "Academind",
+      "url": "https://www.youtube.com/watch?v=x0uinJvhNxI",
+      "date": "1 year ago"
+    },
+    {
+      "id": 27,
+      "title": "Docker for Beginners",
+      "thumbnail": "https://img.youtube.com/vi/pTFZFxd4hOI/mqdefault.jpg",
+      "views": "1.3M",
+      "duration": "45:50",
+      "channel": "Traversy Media",
+      "url": "https://www.youtube.com/watch?v=pTFZFxd4hOI",
+      "date": "2 years ago"
+    },
+    {
+      "id": 28,
+      "title": "React Hooks Explained",
+      "thumbnail": "https://img.youtube.com/vi/f687hBjwFcM/mqdefault.jpg",
+      "views": "950K",
+      "duration": "32:15",
+      "channel": "Programming with Mosh",
+      "url": "https://www.youtube.com/watch?v=f687hBjwFcM",
+      "date": "2 years ago"
+    },
+    {
+      "id": 29,
+      "title": "Angular Full Course",
+      "thumbnail": "https://img.youtube.com/vi/k5E2AVpwsko/mqdefault.jpg",
+      "views": "1.7M",
+      "duration": "3:12:50",
+      "channel": "Programming with Mosh",
+      "url": "https://www.youtube.com/watch?v=k5E2AVpwsko",
+      "date": "3 years ago"
+    },
+    {
+      "id": 30,
+      "title": "Vue.js Crash Course",
+      "thumbnail": "https://img.youtube.com/vi/4deVCNJq3qc/mqdefault.jpg",
+      "views": "2.1M",
+      "duration": "1:30:10",
+      "channel": "Traversy Media",
+      "url": "https://www.youtube.com/watch?v=4deVCNJq3qc",
+      "date": "2 years ago"
+    },
+    {
+      "id": 31,
+      "title": "React Query Tutorial",
+      "thumbnail": "https://img.youtube.com/vi/seU46c6Jz7E/mqdefault.jpg",
+      "views": "380K",
+      "duration": "40:05",
+      "channel": "Code Evolution",
+      "url": "https://www.youtube.com/watch?v=seU46c6Jz7E",
+      "date": "9 months ago"
+    },
+    {
+      "id": 32,
+      "title": "GraphQL Crash Course",
+      "thumbnail": "https://img.youtube.com/vi/Y0lDGjwRYKw/mqdefault.jpg",
+      "views": "1.2M",
+      "duration": "55:30",
+      "channel": "Net Ninja",
+      "url": "https://www.youtube.com/watch?v=Y0lDGjwRYKw",
+      "date": "1 year ago"
+    },
+    {
+      "id": 33,
+      "title": "Sass Crash Course",
+      "thumbnail": "https://img.youtube.com/vi/nu5mdN2JIwM/mqdefault.jpg",
+      "views": "1.1M",
+      "duration": "50:22",
+      "channel": "Traversy Media",
+      "url": "https://www.youtube.com/watch?v=nu5mdN2JIwM",
+      "date": "3 years ago"
+    },
+    {
+      "id": 34,
+      "title": "React Router v6 Tutorial",
+      "thumbnail": "https://img.youtube.com/vi/k4mjF4sPITE/mqdefault.jpg",
+      "views": "640K",
+      "duration": "42:12",
+      "channel": "Web Dev Simplified",
+      "url": "https://www.youtube.com/watch?v=k4mjF4sPITE",
+      "date": "1 year ago"
+    },
+    {
+      "id": 35,
+      "title": "Redux Explained Simply",
+      "thumbnail": "https://img.youtube.com/vi/poQXNp9ItL4/mqdefault.jpg",
+      "views": "2.3M",
+      "duration": "38:20",
+      "channel": "Programming with Mosh",
+      "url": "https://www.youtube.com/watch?v=poQXNp9ItL4",
+      "date": "2 years ago"
+    },
+    {
+      "id": 36,
+      "title": "Firebase Authentication Tutorial",
+      "thumbnail": "https://img.youtube.com/vi/7I5A9kvE2PY/mqdefault.jpg",
+      "views": "580K",
+      "duration": "47:15",
+      "channel": "Fireship",
+      "url": "https://www.youtube.com/watch?v=7I5A9kvE2PY",
+      "date": "10 months ago"
+    },
+    {
+      "id": 37,
+      "title": "AWS Crash Course",
+      "thumbnail": "https://img.youtube.com/vi/ulprqHHWlng/mqdefault.jpg",
+      "views": "1.6M",
+      "duration": "1:45:20",
+      "channel": "FreeCodeCamp",
+      "url": "https://www.youtube.com/watch?v=ulprqHHWlng",
+      "date": "2 years ago"
+    },
+    {
+      "id": 38,
+      "title": "Linux for Beginners",
+      "thumbnail": "https://img.youtube.com/vi/wBp0Rb-ZJak/mqdefault.jpg",
+      "views": "2.9M",
+      "duration": "1:20:00",
+      "channel": "ProgrammingKnowledge",
+      "url": "https://www.youtube.com/watch?v=wBp0Rb-ZJak",
+      "date": "4 years ago"
+    },
+    {
+      "id": 39,
+      "title": "How the Internet Works",
+      "thumbnail": "https://img.youtube.com/vi/7_LPdttKXPc/mqdefault.jpg",
+      "views": "5.1M",
+      "duration": "12:30",
+      "channel": "Code Academy",
+      "url": "https://www.youtube.com/watch?v=7_LPdttKXPc",
+      "date": "5 years ago"
+    },
+    {
+      "id": 40,
+      "title": "Bash Scripting Full Course",
+      "thumbnail": "https://img.youtube.com/vi/e7BufAVwDiM/mqdefault.jpg",
+      "views": "850K",
+      "duration": "2:12:00",
+      "channel": "The Net Ninja",
+      "url": "https://www.youtube.com/watch?v=e7BufAVwDiM",
+      "date": "2 years ago"
+    },
+    {
+      "id": 41,
+      "title": "AI for Beginners",
+      "thumbnail": "https://img.youtube.com/vi/JMUxmLyrhSk/mqdefault.jpg",
+      "views": "3.4M",
+      "duration": "1:10:40",
+      "channel": "FreeCodeCamp",
+      "url": "https://www.youtube.com/watch?v=JMUxmLyrhSk",
+      "date": "2 years ago"
+    },
+    {
+      "id": 42,
+      "title": "HTML & CSS Full Course",
+      "thumbnail": "https://img.youtube.com/vi/mU6anWqZJcc/mqdefault.jpg",
+      "views": "8.1M",
+      "duration": "6:00:00",
+      "channel": "FreeCodeCamp",
+      "url": "https://www.youtube.com/watch?v=mU6anWqZJcc",
+      "date": "5 years ago"
+    },
+    {
+      "id": 43,
+      "title": "Cybersecurity Crash Course",
+      "thumbnail": "https://img.youtube.com/vi/inWWhr5tnEA/mqdefault.jpg",
+      "views": "2.5M",
+      "duration": "1:25:10",
+      "channel": "ProgrammingKnowledge",
+      "url": "https://www.youtube.com/watch?v=inWWhr5tnEA",
+      "date": "3 years ago"
+    },
+    {
+      "id": 44,
+      "title": "Kubernetes Tutorial",
+      "thumbnail": "https://img.youtube.com/vi/X48VuDVv0do/mqdefault.jpg",
+      "views": "1.9M",
+      "duration": "1:55:22",
+      "channel": "TechWorld with Nana",
+      "url": "https://www.youtube.com/watch?v=X48VuDVv0do",
+      "date": "2 years ago"
+    },
+    {
+      "id": 45,
+      "title": "Blockchain Explained",
+      "thumbnail": "https://img.youtube.com/vi/SSo_EIwHSd4/mqdefault.jpg",
+      "views": "4.7M",
+      "duration": "23:12",
+      "channel": "Simply Explained",
+      "url": "https://www.youtube.com/watch?v=SSo_EIwHSd4",
+      "date": "4 years ago"
+    },
+    {
+      "id": 46,
+      "title": "Deep Learning Full Course",
+      "thumbnail": "https://img.youtube.com/vi/tPYj3fFJGjk/mqdefault.jpg",
+      "views": "2.2M",
+      "duration": "5:10:15",
+      "channel": "FreeCodeCamp",
+      "url": "https://www.youtube.com/watch?v=tPYj3fFJGjk",
+      "date": "1 year ago"
+    },
+    {
+      "id": 47,
+      "title": "React Performance Optimization",
+      "thumbnail": "https://img.youtube.com/vi/cCOL7MC4Pl0/mqdefault.jpg",
+      "views": "510K",
+      "duration": "36:15",
+      "channel": "Fireship",
+      "url": "https://www.youtube.com/watch?v=cCOL7MC4Pl0",
+      "date": "8 months ago"
+    },
+    {
+      "id": 48,
+      "title": "Design Patterns in JavaScript",
+      "thumbnail": "https://img.youtube.com/vi/tAuRQs_d9F8/mqdefault.jpg",
+      "views": "1.4M",
+      "duration": "1:45:00",
+      "channel": "Academind",
+      "url": "https://www.youtube.com/watch?v=tAuRQs_d9F8",
+      "date": "2 years ago"
+    },
+    {
+      "id": 49,
+      "title": "Java Full Course",
+      "thumbnail": "https://img.youtube.com/vi/A74TOX803D0/mqdefault.jpg",
+      "views": "6.8M",
+      "duration": "6:12:40",
+      "channel": "Programming with Mosh",
+      "url": "https://www.youtube.com/watch?v=A74TOX803D0",
+      "date": "4 years ago"
+    },
+    {
+      "id": 50,
+      "title": "API Development with Node.js",
+      "thumbnail": "https://img.youtube.com/vi/ENrzD9HAZK4/mqdefault.jpg",
+      "views": "920K",
+      "duration": "1:25:12",
+      "channel": "Traversy Media",
+      "url": "https://www.youtube.com/watch?v=ENrzD9HAZK4",
+      "date": "1 year ago"
+    },
+    {
+      "id": 51,
+      "title": "PostgreSQL Tutorial",
+      "thumbnail": "https://img.youtube.com/vi/qw--VYLpxG4/mqdefault.jpg",
+      "views": "1.5M",
+      "duration": "1:40:10",
+      "channel": "The Net Ninja",
+      "url": "https://www.youtube.com/watch?v=qw--VYLpxG4",
+      "date": "2 years ago"
+    },
+    {
+      "id": 52,
+      "title": "Software Engineering Basics",
+      "thumbnail": "https://img.youtube.com/vi/O753uuutqH8/mqdefault.jpg",
+      "views": "2.2M",
+      "duration": "58:22",
+      "channel": "Code Academy",
+      "url": "https://www.youtube.com/watch?v=O753uuutqH8",
+      "date": "3 years ago"
+    }    
+  ],
+
+
+
+
+
+
+
+
+
+
+
+
+ "shorts": [
+  {
+    "id": 1,
+    "title": "Top JavaScript Frameworks to Master in 2025!",
+    "thumbnail": "https://img.youtube.com/vi/Aai9QKXIcn4/maxresdefault.jpg",
+    "views": "1.2M",
+    "duration": "0:42",
+    "channel": "TechBit",
+    "url": "https://www.youtube.com/shorts/Aai9QKXIcn4",
+    "date": "8 months ago"
+  },
+  {
+    "id": 2,
+    "title": "Top 10 Modern JavaScript Patterns for 2025",
+    "thumbnail": "https://img.youtube.com/vi/TDTWqjwdbO8/maxresdefault.jpg",
+    "views": "890K",
+    "duration": "0:55",
+    "channel": "CodeEvolve",
+    "url": "https://www.youtube.com/shorts/TDTWqjwdbO8",
+    "date": "10 months ago"
+  },
+  {
+    "id": 3,
+    "title": "TypeScript or JavaScript: Which one in 2025?",
+    "thumbnail": "https://img.youtube.com/vi/opb8Sz4VxB8/maxresdefault.jpg",
+    "views": "750K",
+    "duration": "0:38",
+    "channel": "DevInsights",
+    "url": "https://www.youtube.com/shorts/opb8Sz4VxB8",
+    "date": "11 months ago"
+  },
+  {
+    "id": 4,
+    "title": "useId Hook in React JS Explained",
+    "thumbnail": "https://img.youtube.com/vi/GBBI7nWFNsk/maxresdefault.jpg",
+    "views": "430K",
+    "duration": "0:25",
+    "channel": "ReactMastery",
+    "url": "https://www.youtube.com/shorts/GBBI7nWFNsk",
+    "date": "6 months ago"
+  },
+  {
+    "id": 5,
+    "title": "Quick Git Branching Tip for Beginners",
+    "thumbnail": "https://img.youtube.com/vi/YyFrdoD-Wjk/maxresdefault.jpg",
+    "views": "320K",
+    "duration": "0:40",
+    "channel": "GitGuru",
+    "url": "https://www.youtube.com/shorts/YyFrdoD-Wjk",
+    "date": "4 months ago"
+  },
+  {
+    "id": 6,
+    "title": "CSS Grid Layout in 60 Seconds",
+    "thumbnail": "https://img.youtube.com/vi/6rbaZTEDiV8/maxresdefault.jpg",
+    "views": "1.5M",
+    "duration": "1:00",
+    "channel": "CSSWizardry",
+    "url": "https://www.youtube.com/shorts/6rbaZTEDiV8",
+    "date": "2 months ago"
+  },
+  {
+    "id": 7,
+    "title": "React useEffect Hook Crash Course",
+    "thumbnail": "https://img.youtube.com/vi/L4BECT4I3XI/sddefault.jpg",
+    "views": "560K",
+    "duration": "0:50",
+    "channel": "HookHeroes",
+    "url": "https://www.youtube.com/shorts/L4BECT4I3XI",
+    "date": "3 weeks ago"
+  },
+  {
+    "id": 8,
+    "title": "Git Rebase vs Merge: Quick Tip",
+    "thumbnail": "https://img.youtube.com/vi/nzv0sbfprJo/maxresdefault.jpg",
+    "views": "410K",
+    "duration": "0:35",
+    "channel": "VersionControlPro",
+    "url": "https://www.youtube.com/shorts/nzv0sbfprJo",
+    "date": "1 month ago"
+  },
+  {
+    "id": 9,
+    "title": "Advanced CSS Animations Trick",
+    "thumbnail": "https://img.youtube.com/vi/QPnGaFnVXm8/maxresdefault.jpg",
+    "views": "670K",
+    "duration": "0:45",
+    "channel": "AnimCSS",
+    "url": "https://www.youtube.com/shorts/QPnGaFnVXm8",
+    "date": "5 months ago"
+  },
+  {
+    "id": 10,
+    "title": "useState Hook in React: Pro Tip",
+    "thumbnail": "https://img.youtube.com/vi/yP7pkFr5KXg/maxresdefault.jpg",
+    "views": "980K",
+    "duration": "0:30",
+    "channel": "ReactTipsDaily",
+    "url": "https://www.youtube.com/shorts/yP7pkFr5KXg",
+    "date": "7 months ago"
+  },
+  {
+    "id": 11,
+    "title": "TypeScript or JavaScript: Which one in 2025?",
+    "thumbnail": "https://img.youtube.com/vi/opb8Sz4VxB8/maxresdefault.jpg",
+    "views": "750K",
+    "duration": "0:38",
+    "channel": "DevInsights",
+    "url": "https://www.youtube.com/shorts/opb8Sz4VxB8",
+    "date": "11 months ago"
+  },
+  {
+    "id": 12,
+    "title": "React Router v6 Quick Guide",
+    "thumbnail": "https://img.youtube.com/vi/NuU7r9e8n8k/maxresdefault.jpg",
+    "views": "500K",
+    "duration": "0:50",
+    "channel": "ReactMastery",
+    "url": "https://www.youtube.com/shorts/NuU7r9e8n8k",
+    "date": "2 months ago"
+  },
+  {
+    "id": 13,
+    "title": "10 JavaScript Tricks You Didn't Know",
+    "thumbnail": "https://img.youtube.com/vi/W5WhlO8dP7g/maxresdefault.jpg",
+    "views": "1M",
+    "duration": "0:48",
+    "channel": "CodeEvolve",
+    "url": "https://www.youtube.com/shorts/W5WhlO8dP7g",
+    "date": "3 months ago"
+  },
+  {
+    "id": 14,
+    "title": "Tailwind CSS: Hidden Features",
+    "thumbnail": "https://img.youtube.com/vi/F6dY1Zs0W3I/maxresdefault.jpg",
+    "views": "430K",
+    "duration": "0:35",
+    "channel": "CSSWizardry",
+    "url": "https://www.youtube.com/shorts/F6dY1Zs0W3I",
+    "date": "1 month ago"
+  },
+  {
+    "id": 15,
+    "title": "JavaScript Async/Await Explained in 60s",
+    "thumbnail": "https://img.youtube.com/vi/3pA6v9c1Iq0/maxresdefault.jpg",
+    "views": "890K",
+    "duration": "1:00",
+    "channel": "DevInsights",
+    "url": "https://www.youtube.com/shorts/3pA6v9c1Iq0",
+    "date": "4 months ago"
+  },
+  {
+    "id": 16,
+    "title": "Next.js 14 New Features in 60s",
+    "thumbnail": "https://img.youtube.com/vi/2mXc4rPqvXU/maxresdefault.jpg",
+    "views": "770K",
+    "duration": "0:55",
+    "channel": "TechBit",
+    "url": "https://www.youtube.com/shorts/2mXc4rPqvXU",
+    "date": "3 months ago"
+  },
+  {
+    "id": 17,
+    "title": "React Context API: Quick Example",
+    "thumbnail": "https://img.youtube.com/vi/6g7v2tD1a6k/maxresdefault.jpg",
+    "views": "610K",
+    "duration": "0:45",
+    "channel": "HookHeroes",
+    "url": "https://www.youtube.com/shorts/6g7v2tD1a6k",
+    "date": "2 weeks ago"
+  },
+  {
+    "id": 18,
+    "title": "CSS Flexbox: Best Practices",
+    "thumbnail": "https://img.youtube.com/vi/MvD2WJ7TpZ8/maxresdefault.jpg",
+    "views": "680K",
+    "duration": "0:50",
+    "channel": "CSSWizardry",
+    "url": "https://www.youtube.com/shorts/MvD2WJ7TpZ8",
+    "date": "1 month ago"
+  },
+  {
+    "id": 19,
+    "title": "10 VS Code Extensions for JS Devs",
+    "thumbnail": "https://img.youtube.com/vi/9f7kL8Z0I3U/maxresdefault.jpg",
+    "views": "720K",
+    "duration": "0:40",
+    "channel": "CodeEvolve",
+    "url": "https://www.youtube.com/shorts/9f7kL8Z0I3U",
+    "date": "2 months ago"
+  },
+  {
+    "id": 20,
+    "title": "React Suspense Explained Quickly",
+    "thumbnail": "https://img.youtube.com/vi/h5vT8QZxR1k/maxresdefault.jpg",
+    "views": "530K",
+    "duration": "0:35",
+    "channel": "ReactTipsDaily",
+    "url": "https://www.youtube.com/shorts/h5vT8QZxR1k",
+    "date": "1 month ago"
+  },
+  {
+    "id": 21,
+    "title": "JavaScript Event Loop in 60 Seconds",
+    "thumbnail": "https://img.youtube.com/vi/K3GdOq1F_7M/maxresdefault.jpg",
+    "views": "810K",
+    "duration": "1:00",
+    "channel": "DevInsights",
+    "url": "https://www.youtube.com/shorts/K3GdOq1F_7M",
+    "date": "5 months ago"
+  },
+  {
+    "id": 22,
+    "title": "React Performance Optimization Tips",
+    "thumbnail": "https://img.youtube.com/vi/Z1sH7Xk9a9E/maxresdefault.jpg",
+    "views": "470K",
+    "duration": "0:50",
+    "channel": "HookHeroes",
+    "url": "https://www.youtube.com/shorts/Z1sH7Xk9a9E",
+    "date": "2 weeks ago"
+  },
+  {
+    "id": 23,
+    "title": "CSS Variables: Quick Guide",
+    "thumbnail": "https://img.youtube.com/vi/4bY9XcJtWkQ/maxresdefault.jpg",
+    "views": "590K",
+    "duration": "0:45",
+    "channel": "CSSWizardry",
+    "url": "https://www.youtube.com/shorts/4bY9XcJtWkQ",
+    "date": "3 weeks ago"
+  },
+  {
+    "id": 24,
+    "title": "Top 5 JavaScript Debugging Tips",
+    "thumbnail": "https://img.youtube.com/vi/YuN8x9Z3JkE/maxresdefault.jpg",
+    "views": "660K",
+    "duration": "0:40",
+    "channel": "CodeEvolve",
+    "url": "https://www.youtube.com/shorts/YuN8x9Z3JkE",
+    "date": "1 month ago"
+  },
+  {
+    "id": 25,
+    "title": "React Forms Simplified",
+    "thumbnail": "https://img.youtube.com/vi/o9L2f1n8T6I/maxresdefault.jpg",
+    "views": "550K",
+    "duration": "0:35",
+    "channel": "ReactTipsDaily",
+    "url": "https://www.youtube.com/shorts/o9L2f1n8T6I",
+    "date": "2 weeks ago"
+  },
+  {
+    "id": 26,
+    "title": "TypeScript Generics in 60 Seconds",
+    "thumbnail": "https://img.youtube.com/vi/U9x3wY2qI0E/maxresdefault.jpg",
+    "views": "720K",
+    "duration": "1:00",
+    "channel": "DevInsights",
+    "url": "https://www.youtube.com/shorts/U9x3wY2qI0E",
+    "date": "3 months ago"
+  },
+  {
+    "id": 27,
+    "title": "React useMemo Hook Quick Tip",
+    "thumbnail": "https://img.youtube.com/vi/H1k9J7l4X2U/maxresdefault.jpg",
+    "views": "480K",
+    "duration": "0:35",
+    "channel": "HookHeroes",
+    "url": "https://www.youtube.com/shorts/H1k9J7l4X2U",
+    "date": "2 weeks ago"
+  },
+  {
+    "id": 28,
+    "title": "CSS Clip-Path Tricks",
+    "thumbnail": "https://img.youtube.com/vi/P2QjH3k9B2I/maxresdefault.jpg",
+    "views": "560K",
+    "duration": "0:40",
+    "channel": "CSSWizardry",
+    "url": "https://www.youtube.com/shorts/P2QjH3k9B2I",
+    "date": "1 month ago"
+  },
+  {
+    "id": 29,
+    "title": "JavaScript Destructuring Tips",
+    "thumbnail": "https://img.youtube.com/vi/9mF3qT2lU5A/maxresdefault.jpg",
+    "views": "610K",
+    "duration": "0:45",
+    "channel": "CodeEvolve",
+    "url": "https://www.youtube.com/shorts/9mF3qT2lU5A",
+    "date": "2 months ago"
+  },
+  {
+    "id": 30,
+    "title": "React useCallback Hook in Action",
+    "thumbnail": "https://img.youtube.com/vi/R3v2kJ1pQ6E/maxresdefault.jpg",
+    "views": "530K",
+    "duration": "0:50",
+    "channel": "ReactTipsDaily",
+    "url": "https://www.youtube.com/shorts/R3v2kJ1pQ6E",
+    "date": "3 weeks ago"
+  }
+],
+
+
+
+
+
+
+
+
+
+
+
+  "comments": [
+    {
+      "id": 1,
+      "username": "AliCoder",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "comment": "Zo‘r video! Juda foydali bo‘ldi 👏",
+      "likes": 34,
+      "time": "2 soat oldin"
+    },
+    {
+      "id": 2,
+      "username": "WebMaster99",
+      "avatar": "https://i.pravatar.cc/150?img=2",
+      "comment": "Design chiroyli chiqibdi, lekin kod qismini tushunmadim.",
+      "likes": 12,
+      "time": "3 soat oldin"
+    },
+    {
+      "id": 3,
+      "username": "NodirDev",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+      "comment": "Bu dars menga juda yoqdi. Aynan shunaqa content kerak edi 🔥",
+      "likes": 58,
+      "time": "5 daqiqa oldin"
+    },
+    {
+      "id": 4,
+      "username": "Soliha_",
+      "avatar": "https://i.pravatar.cc/150?img=4",
+      "comment": "Boshida sekinroq tushuntirsangiz yanada yaxshi bo‘lardi.",
+      "likes": 7,
+      "time": "1 kun oldin"
+    },
+    {
+      "id": 5,
+      "username": "Rustam.js",
+      "avatar": "https://i.pravatar.cc/150?img=5",
+      "comment": "React qismini ko‘proq tushuntirib bering iltimos 🙏",
+      "likes": 23,
+      "time": "4 soat oldin"
+    },
+    {
+      "id": 6,
+      "username": "DesignQueen",
+      "avatar": "https://i.pravatar.cc/150?img=6",
+      "comment": "UI juda toza chiqibdi 😍 Rang tanlovi ham yoqimli.",
+      "likes": 40,
+      "time": "1 soat oldin"
+    },
+    {
+      "id": 7,
+      "username": "FrontEndGuru",
+      "avatar": "https://i.pravatar.cc/150?img=7",
+      "comment": "Kod strukturasini juda yoqtirdim! Clean code 👌",
+      "likes": 29,
+      "time": "2 kun oldin"
+    },
+    {
+      "id": 8,
+      "username": "BekDev",
+      "avatar": "https://i.pravatar.cc/150?img=8",
+      "comment": "Shortslar sonini ko‘paytirish kerak, juda tez tugaydi 😅",
+      "likes": 15,
+      "time": "1 kun oldin"
+    },
+    {
+      "id": 9,
+      "username": "Amina",
+      "avatar": "https://i.pravatar.cc/150?img=9",
+      "comment": "Super! Shu kabi loyihalarni ko‘proq chiqaring 🔥",
+      "likes": 61,
+      "time": "6 daqiqa oldin"
+    },
+    {
+      "id": 10,
+      "username": "Samir",
+      "avatar": "https://i.pravatar.cc/150?img=10",
+      "comment": "Qayerdan JSON faylni ulaganingizni tushunmadim, tushuntiring iltimos.",
+      "likes": 9,
+      "time": "3 soat oldin"
+    },
+    {
+      "id": 11,
+      "username": "Lola",
+      "avatar": "https://i.pravatar.cc/150?img=11",
+      "comment": "Background musiqasi juda yoqimli edi 🎵",
+      "likes": 45,
+      "time": "7 soat oldin"
+    },
+    {
+      "id": 12,
+      "username": "Iskandar",
+      "avatar": "https://i.pravatar.cc/150?img=12",
+      "comment": "Bu loyihani GitHubga joyladingizmi?",
+      "likes": 6,
+      "time": "1 kun oldin"
+    },
+    {
+      "id": 13,
+      "username": "Mariya",
+      "avatar": "https://i.pravatar.cc/150?img=13",
+      "comment": "Tushunarli, oddiy tilda tushuntirgansiz 👏",
+      "likes": 37,
+      "time": "4 soat oldin"
+    },
+    {
+      "id": 14,
+      "username": "DevRust",
+      "avatar": "https://i.pravatar.cc/150?img=14",
+      "comment": "Dark mode qo‘shsangiz, umuman zo‘r bo‘lardi 🌙",
+      "likes": 25,
+      "time": "2 kun oldin"
+    },
+    {
+      "id": 15,
+      "username": "Ahror",
+      "avatar": "https://i.pravatar.cc/150?img=15",
+      "comment": "Kutilmagan darajada professional chiqibdi!",
+      "likes": 50,
+      "time": "9 daqiqa oldin"
+    },
+    {
+      "id": 16,
+      "username": "Sardor",
+      "avatar": "https://i.pravatar.cc/150?img=16",
+      "comment": "Loader animatsiyasi yoqdi 🔁 Juda silliq ishlayapti.",
+      "likes": 22,
+      "time": "12 soat oldin"
+    },
+    {
+      "id": 17,
+      "username": "Aziza",
+      "avatar": "https://i.pravatar.cc/150?img=17",
+      "comment": "Har doimgidek a’lo darajada! 👍",
+      "likes": 44,
+      "time": "1 kun oldin"
+    },
+    {
+      "id": 18,
+      "username": "CodeMan",
+      "avatar": "https://i.pravatar.cc/150?img=18",
+      "comment": "Responsiv qismi bilan ishlashda muammo bo‘lyapti, yordam kerak.",
+      "likes": 11,
+      "time": "8 soat oldin"
+    },
+    {
+      "id": 19,
+      "username": "Laylo",
+      "avatar": "https://i.pravatar.cc/150?img=19",
+      "comment": "Shunaqa videolarni har kuni chiqarsangiz bo‘ladi 🎥",
+      "likes": 39,
+      "time": "30 daqiqa oldin"
+    },
+    {
+      "id": 20,
+      "username": "Farrukh",
+      "avatar": "https://i.pravatar.cc/150?img=20",
+      "comment": "Kodni ko‘chirib sinab ko‘rdim, hammasi ishlayapti 🔥",
+      "likes": 28,
+      "time": "2 soat oldin"
+    },
+    {
+      "id": 21,
+      "username": "Umar",
+      "avatar": "https://i.pravatar.cc/150?img=21",
+      "comment": "JSON orqali ishlash qiziqarli ekan 😎",
+      "likes": 17,
+      "time": "5 soat oldin"
+    },
+    {
+      "id": 22,
+      "username": "Bobur",
+      "avatar": "https://i.pravatar.cc/150?img=22",
+      "comment": "Video juda qisqa, lekin mazmunli 💪",
+      "likes": 19,
+      "time": "6 soat oldin"
+    },
+    {
+      "id": 23,
+      "username": "Diyor",
+      "avatar": "https://i.pravatar.cc/150?img=23",
+      "comment": "Shu loyihaga like bosmasdan iloj yo‘q 😄",
+      "likes": 33,
+      "time": "4 soat oldin"
+    },
+    {
+      "id": 24,
+      "username": "Anora",
+      "avatar": "https://i.pravatar.cc/150?img=24",
+      "comment": "Tushuntirishdagi sadoqatingizga rahmat 👏👏👏",
+      "likes": 41,
+      "time": "2 kun oldin"
+    },
+    {
+      "id": 25,
+      "username": "Timur",
+      "avatar": "https://i.pravatar.cc/150?img=25",
+      "comment": "Bu loyihani Figma’da chizib berganmisiz?",
+      "likes": 8,
+      "time": "1 kun oldin"
+    },
+    {
+      "id": 26,
+      "username": "Adiba",
+      "avatar": "https://i.pravatar.cc/150?img=26",
+      "comment": "Har safar sizning videolaringizdan nimadir o‘rganaman ❤️",
+      "likes": 57,
+      "time": "10 daqiqa oldin"
+    },
+    {
+      "id": 27,
+      "username": "Max",
+      "avatar": "https://i.pravatar.cc/150?img=27",
+      "comment": "Haqiqatan ham oson va tushunarli qilib tushuntirgansiz!",
+      "likes": 31,
+      "time": "15 daqiqa oldin"
+    },
+    {
+      "id": 28,
+      "username": "Nafisa",
+      "avatar": "https://i.pravatar.cc/150?img=28",
+      "comment": "Shunaqa loyihani portfolioga qo‘shish mumkinmi?",
+      "likes": 16,
+      "time": "20 soat oldin"
+    },
+    {
+      "id": 29,
+      "username": "Emir",
+      "avatar": "https://i.pravatar.cc/150?img=29",
+      "comment": "Comment qoldirmasdan o‘tolmadim 😂 Zo‘r!",
+      "likes": 38,
+      "time": "3 soat oldin"
+    },
+    {
+      "id": 30,
+      "username": "Dildora",
+      "avatar": "https://i.pravatar.cc/150?img=30",
+      "comment": "Header qismi juda chiroyli chiqqan 💛",
+      "likes": 22,
+      "time": "12 soat oldin"
+    },
+    {
+      "id": 31,
+      "username": "Otabek",
+      "avatar": "https://i.pravatar.cc/150?img=31",
+      "comment": "Loaderni qanday yozganingizni ko‘rsatib bersangiz yaxshi bo‘lardi.",
+      "likes": 13,
+      "time": "7 soat oldin"
+    },
+    {
+      "id": 32,
+      "username": "Madinabonu",
+      "avatar": "https://i.pravatar.cc/150?img=32",
+      "comment": "Bu loyihani sinfdagi hamma ko‘rib chiqdi 😄",
+      "likes": 47,
+      "time": "5 daqiqa oldin"
+    },
+    {
+      "id": 33,
+      "username": "Said",
+      "avatar": "https://i.pravatar.cc/150?img=33",
+      "comment": "Video sifatini biroz yaxshilasa bo‘ladi, lekin mazmuni top! 💯",
+      "likes": 14,
+      "time": "1 kun oldin"
+    },
+    {
+      "id": 34,
+      "username": "Azim",
+      "avatar": "https://i.pravatar.cc/150?img=34",
+      "comment": "JavaScript qismi qiziqarli bo‘ldi, rahmat ustoz!",
+      "likes": 30,
+      "time": "9 soat oldin"
+    },
+    {
+      "id": 35,
+      "username": "Malika",
+      "avatar": "https://i.pravatar.cc/150?img=35",
+      "comment": "Sizni kuzatib boraman, har safar yangi narsani o‘rganaman 💖",
+      "likes": 62,
+      "time": "2 soat oldin"
+    },
+    {
+      "id": 36,
+      "username": "Bekzod",
+      "avatar": "https://i.pravatar.cc/150?img=36",
+      "comment": "Kodni VSCode’da ochsam xatolik chiqyapti, iltimos yordam bering.",
+      "likes": 5,
+      "time": "14 soat oldin"
+    },
+    {
+      "id": 37,
+      "username": "Nozima",
+      "avatar": "https://i.pravatar.cc/150?img=37",
+      "comment": "Shu videoni ko‘rib motivatsiya oldim ❤️",
+      "likes": 51,
+      "time": "8 daqiqa oldin"
+    },
+    {
+      "id": 38,
+      "username": "Jasur",
+      "avatar": "https://i.pravatar.cc/150?img=38",
+      "comment": "Har bir so‘z joyida, zo‘r ishlov berilgan.",
+      "likes": 18,
+      "time": "5 soat oldin"
+    },
+    {
+      "id": 39,
+      "username": "Zarina",
+      "avatar": "https://i.pravatar.cc/150?img=39",
+      "comment": "Font tanlovi juda professional 👌",
+      "likes": 28,
+      "time": "3 soat oldin"
+    },
+    {
+      "id": 40,
+      "username": "Alisher",
+      "avatar": "https://i.pravatar.cc/150?img=40",
+      "comment": "Eng yaxshi tutoriallardan biri! 😍",
+      "likes": 70,
+      "time": "1 soat oldin"
+    }
+  ],
+
+
+  "music": [
+    {
+      "id": 1,
+      "title": "Lady Gaga, Bruno Mars - Die With A Smile",
+      "thumbnail": "https://img.youtube.com/vi/AdBzzpq3xV4/maxresdefault.jpg",
+      "views": "1.1M",
+      "duration": "0:45",
+      "channel": "MusicVibes",
+      "url": "https://www.youtube.com/watch?v=AdBzzpq3xV4&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS",
+      "date": "2 weeks ago"
+    },
+    {
+      "id": 2,
+      "title": "Alex Warren - Ordinary (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/byxFUKxhT3s/maxresdefault.jpg",
+      "views": "950K",
+      "duration": "0:50",
+      "channel": "RockLegends",
+      "url": "https://www.youtube.com/watch?v=byxFUKxhT3s&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=3",
+      "date": "1 month ago"
+    },
+    {
+      "id": 3,
+      "title": "Gigi Perez - Sailor Song (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/KZGWfHdfWQs/maxresdefault.jpg",
+      "views": "1.4M",
+      "duration": "1:00",
+      "channel": "LoFiNation",
+      "url": "https://www.youtube.com/watch?v=KZGWfHdfWQs&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=5",
+      "date": "2 months ago"
+    },
+    {
+      "id": 4,
+      "title": "Gracie Abrams - That’s So True (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/K57UcxcvqnM/maxresdefault.jpg",
+      "views": "800K",
+      "duration": "0:55",
+      "channel": "RelaxBeats",
+      "url": "https://www.youtube.com/watch?v=K57UcxcvqnM&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=6",
+      "date": "3 weeks ago"
+    },
+    {
+      "id": 5,
+      "title": "Benson Boone - Beautiful Things (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/5ng1ypdkRIc/maxresdefault.jpg",
+      "views": "860K",
+      "duration": "0:58",
+      "channel": "BeatLab",
+      "url": "https://www.youtube.com/watch?v=5ng1ypdkRIc&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=7",
+      "date": "1 month ago"
+    },
+    {
+      "id": 6,
+      "title": "Doechii - Anxiety (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/1EF0VOd3WGA/maxresdefault.jpg",
+      "views": "1.2M",
+      "duration": "0:54",
+      "channel": "ElectroWave",
+      "url": "https://www.youtube.com/watch?v=1EF0VOd3WGA&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=9",
+      "date": "3 months ago"
+    },
+    {
+      "id": 7,
+      "title": "Myles Smith - Stargazing (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/_u4nJakuLNY/maxresdefault.jpg",
+      "views": "700K",
+      "duration": "1:10",
+      "channel": "SmoothJazz",
+      "url": "https://www.youtube.com/watch?v=_u4nJakuLNY&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=13",
+      "date": "2 months ago"
+    },
+    {
+      "id": 8,
+      "title": "Sabrina Carpenter - Manchild (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/TAZkHYyio-M/maxresdefault.jpg",
+      "views": "920K",
+      "duration": "0:45",
+      "channel": "ClassicFire",
+      "url": "https://www.youtube.com/watch?v=TAZkHYyio-M&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=18",
+      "date": "3 months ago"
+    },
+    {
+      "id": 9,
+      "title": "Mystical Magical - ​⁠Benson Boone (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/Va43WcOH0XQ/maxresdefault.jpg",
+      "views": "1.5M",
+      "duration": "0:50",
+      "channel": "RapZone",
+      "url": "https://www.youtube.com/watch?v=Va43WcOH0XQ&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=23",
+      "date": "2 weeks ago"
+    },
+    {
+      "id": 10,
+      "title": "Ravyn Lenae - Love Me Not (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/NB7WuqWzDhw/maxresdefault.jpg",
+      "views": "1.1M",
+      "duration": "0:59",
+      "channel": "CineBeats",
+      "url": "https://www.youtube.com/watch?v=NB7WuqWzDhw&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=24",
+      "date": "4 weeks ago"
+    },
+    {
+      "id": 11,
+      "title": "Justin Bieber - DAISIES (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/8xgsIpN7F5I/maxresdefault.jpg",
+      "views": "640K",
+      "duration": "0:47",
+      "channel": "UrbanBeats",
+      "url": "https://www.youtube.com/watch?v=8xgsIpN7F5I&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=26",
+      "date": "3 months ago"
+    },
+    {
+      "id": 12,
+      "title": "*NSYNC - Bye Bye Bye (Lyrics) (Deadpool 3 Soundtrack)",
+      "thumbnail": "https://img.youtube.com/vi/2ydCvkxuNm4/maxresdefault.jpg",
+      "views": "720K",
+      "duration": "1:03",
+      "channel": "JazzSoul",
+      "url": "https://www.youtube.com/watch?v=2ydCvkxuNm4&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=28",
+      "date": "2 months ago"
+    },
+    {
+      "id": 13,
+      "title": "Lola Young - Messy (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/1hpkQ_ag470/maxresdefault.jpg",
+      "views": "850K",
+      "duration": "1:00",
+      "channel": "StringSoul",
+      "url": "https://www.youtube.com/watch?v=1hpkQ_ag470&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=31",
+      "date": "1 month ago"
+    },
+    {
+      "id": 14,
+      "title": "Sabrina Carpenter - Please Please Please (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/dxWXJmsDHE8/maxresdefault.jpg",
+      "views": "560K",
+      "duration": "1:20",
+      "channel": "FolkBeats",
+      "url": "https://www.youtube.com/watch?v=dxWXJmsDHE8&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=32",
+      "date": "1 week ago"
+    },
+    {
+      "id": 15,
+      "title": "Doja Cat - Jealous Type (Lyrics)",
+      "thumbnail": "https://img.youtube.com/vi/PwSUly4K_ls/maxresdefault.jpg",
+      "views": "1.9M",
+      "duration": "1:15",
+      "channel": "VocalPower",
+      "url": "https://www.youtube.com/watch?v=PwSUly4K_ls&list=PLP32wGpgzmIlInfgKVFfCwVsxgGqZNIiS&index=34",
+      "date": "5 days ago"
+    }
+  ],
+
+  "broadcasts": [
+    {
+      "id": 1,
+      "title": "SonLife Broadcasting Network Live Stream",
+      "thumbnail": "https://img.youtube.com/vi/Fhf355W2DME/maxresdefault.jpg",
+      "views": "3.5M",
+      "duration": "1:10:00",
+      "channel": "NASA Live",
+      "url": "https://www.youtube.com/watch?v=Fhf355W2DME",
+      "date": "1 week ago"
+    },
+    {
+      "id": 2,
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://img.youtube.com/vi/iipR5yUp36o/maxresdefault.jpg",
+      "views": "1.8M",
+      "duration": "1:25:00",
+      "channel": "CNN Live",
+      "url": "https://www.youtube.com/watch?v=iipR5yUp36o",
+      "date": "2 days ago"
+    },
+    {
+      "id": 3,
+      "title": "Watch ABC NEWS Australia live | ABC NEWS",
+      "thumbnail": "https://img.youtube.com/vi/vOTiJkg1voo/maxresdefault.jpg",
+      "views": "5.2M",
+      "duration": "1:45:00",
+      "channel": "Apple Events",
+      "url": "https://www.youtube.com/watch?v=vOTiJkg1voo",
+      "date": "4 months ago"
+    },
+    {
+      "id": 4,
+      "title": "🔴 LIVE: Flip Side NEW Game Show! | Full Episodes | LOL! Throwbacks",
+      "thumbnail": "https://img.youtube.com/vi/wJWfV5I2ISo/maxresdefault.jpg",
+      "views": "3M",
+      "duration": "2:00:00",
+      "channel": "BBC News",
+      "url": "https://www.youtube.com/watch?v=wJWfV5I2ISo",
+      "date": "1 month ago"
+    },
+    {
+      "id": 5,
+      "title": "DEEPER RAIN SOUNDS - Healing Stress, Anxiety and Depressive States - Get Rid of Insomnia Forever",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQup3uy05KIHCL0iL4U_ZCk-f7HvOcOhPys-g&s",
+      "views": "2.9M",
+      "duration": "2:15:00",
+      "channel": "BBC Music",
+      "url": "https://www.youtube.com/watch?v=O4FFF06EVu4",
+      "date": "3 weeks ago"
+    },
+    {
+      "id": 6,
+      "title": "LIVE: London Heathrow Airport",
+      "thumbnail": "https://img.youtube.com/vi/RgSK_XwiHJc/maxresdefault.jpg",
+      "views": "4.7M",
+      "duration": "1:55:00",
+      "channel": "FIFA TV",
+      "url": "https://www.youtube.com/watch?v=RgSK_XwiHJc",
+      "date": "5 months ago"
+    },
+    {
+      "id": 7,
+      "title": "🔴LIVE 24/7 LAX Airport Action Runways 24L & 24R | LIVE Plane Spotting with ATC!",
+      "thumbnail": "https://img.youtube.com/vi/NvSp2_eljrI/maxresdefault.jpg",
+      "views": "2.2M",
+      "duration": "2:10:00",
+      "channel": "TechTalks",
+      "url": "https://www.youtube.com/watch?v=NvSp2_eljrI",
+      "date": "2 months ago"
+    },
+    {
+      "id": 8,
+      "title": "24/7 Live from the International Space Station | Dream Trips",
+      "thumbnail": "https://img.youtube.com/vi/0FBiyFpV__g/maxresdefault.jpg",
+      "views": "6.1M",
+      "duration": "3:00:00",
+      "channel": "F1 Live",
+      "url": "https://www.youtube.com/watch?v=0FBiyFpV__g",
+      "date": "1 week ago"
+    },
+    {
+      "id": 9,
+      "title": "Birmingham Airport BHX ✈️ Wet and Windy LIVE 🌧️ Sunday 19th Oct 2025",
+      "thumbnail": "https://img.youtube.com/vi/oQ09TUaKkuo/maxresdefault.jpg",
+      "views": "4.2M",
+      "duration": "2:05:00",
+      "channel": "TalkNow",
+      "url": "https://www.youtube.com/watch?v=oQ09TUaKkuo",
+      "date": "3 months ago"
+    },
+    {
+      "id": 10,
+      "title": "SonLife Broadcasting Network Live Stream",
+      "thumbnail": "https://img.youtube.com/vi/Fhf355W2DME/maxresdefault.jpg",
+      "views": "3.5M",
+      "duration": "1:10:00",
+      "channel": "NASA Live",
+      "url": "https://www.youtube.com/watch?v=Fhf355W2DME",
+      "date": "1 week ago"
+    },
+    {
+      "id": 11,
+      "title": "DEEPER RAIN SOUNDS - Healing Stress, Anxiety and Depressive States - Get Rid of Insomnia Forever",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQup3uy05KIHCL0iL4U_ZCk-f7HvOcOhPys-g&s",
+      "views": "2.9M",
+      "duration": "2:15:00",
+      "channel": "BBC Music",
+      "url": "https://www.youtube.com/watch?v=O4FFF06EVu4",
+      "date": "3 weeks ago"
+    },
+    {
+      "id": 12,
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://img.youtube.com/vi/iipR5yUp36o/maxresdefault.jpg",
+      "views": "1.8M",
+      "duration": "1:25:00",
+      "channel": "CNN Live",
+      "url": "https://www.youtube.com/watch?v=iipR5yUp36o",
+      "date": "2 days ago"
+    },
+    {
+      "id": 13,
+      "title": "Watch ABC NEWS Australia live | ABC NEWS",
+      "thumbnail": "https://img.youtube.com/vi/vOTiJkg1voo/maxresdefault.jpg",
+      "views": "5.2M",
+      "duration": "1:45:00",
+      "channel": "Apple Events",
+      "url": "https://www.youtube.com/watch?v=vOTiJkg1voo",
+      "date": "4 months ago"
+    },
+    {
+      "id": 14,
+      "title": "🔴 LIVE: Flip Side NEW Game Show! | Full Episodes | LOL! Throwbacks",
+      "thumbnail": "https://img.youtube.com/vi/wJWfV5I2ISo/maxresdefault.jpg",
+      "views": "3M",
+      "duration": "2:00:00",
+      "channel": "BBC News",
+      "url": "https://www.youtube.com/watch?v=wJWfV5I2ISo",
+      "date": "1 month ago"
+    },
+    {
+      "id": 15,
+      "title": "DEEPER RAIN SOUNDS - Healing Stress, Anxiety and Depressive States - Get Rid of Insomnia Forever",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQup3uy05KIHCL0iL4U_ZCk-f7HvOcOhPys-g&s",
+      "views": "2.9M",
+      "duration": "2:15:00",
+      "channel": "BBC Music",
+      "url": "https://www.youtube.com/watch?v=O4FFF06EVu4",
+      "date": "3 weeks ago"
+    }
+  ],
+
+  "games": [
+    {
+      "id": 1,
+      "title": "Wow!😍 NEW BEST LOOT GAMEPLAY with/ Groza+AMR🔥Pubg Mobile",
+      "thumbnail": "https://img.youtube.com/vi/z1JX55hiUb8/maxresdefault.jpg",
+      "views": "2.3M",
+      "duration": "0:59",
+      "channel": "GameVerse",
+      "url": "https://www.youtube.com/watch?v=z1JX55hiUb8",
+      "date": "1 week ago"
+    },
+    {
+      "id": 2,
+      "title": "Double Your Money For Every Explosion You Survive",
+      "thumbnail": "https://img.youtube.com/vi/ICNtItWYMNE/maxresdefault.jpg",
+      "views": "4.5M",
+      "duration": "1:00",
+      "channel": "BlockWorld",
+      "url": "https://www.youtube.com/watch?v=ICNtItWYMNE",
+      "date": "3 weeks ago"
+    },
+    {
+      "id": 3,
+      "title": "Hardcore Manhunt - Animation vs. Minecraft Shorts Ep 37",
+      "thumbnail": "https://img.youtube.com/vi/iSFDlT43bxw/maxresdefault.jpg",
+      "views": "7.2M",
+      "duration": "0:58",
+      "channel": "RockstarNews",
+      "url": "https://www.youtube.com/shorts/iSFDlT43bxw",
+      "date": "2 weeks ago"
+    },
+    {
+      "id": 4,
+      "title": "Fortnite Funny Moments 😂",
+      "thumbnail": "https://img.youtube.com/vi/gQ49Np3VnqA/maxresdefault.jpg",
+      "views": "3.8M",
+      "duration": "0:45",
+      "channel": "FortniteZone",
+      "url": "https://www.youtube.com/watch?v=gQ49Np3VnqA",
+      "date": "4 weeks ago"
+    },
+    {
+      "id": 5,
+      "title": "Call of Duty Epic Kills 🔥",
+      "thumbnail": "https://img.youtube.com/vi/XtyV7fedMpw/maxresdefault.jpg",
+      "views": "2.1M",
+      "duration": "0:52",
+      "channel": "CODPlayz",
+      "url": "https://www.youtube.com/watch?v=XtyV7fedMpw",
+      "date": "1 month ago"
+    },
+    {
+      "id": 6,
+      "title": "Top 5 Racing Games of 2025 🏎️",
+      "thumbnail": "https://img.youtube.com/vi/4mwd-D_4lIc/maxresdefault.jpg",
+      "views": "1.8M",
+      "duration": "0:50",
+      "channel": "SpeedZone",
+      "url": "https://www.youtube.com/watch?v=4mwd-D_4lIc",
+      "date": "2 months ago"
+    },
+    {
+      "id": 7,
+      "title": "PUBG Clutch Moments 💪",
+      "thumbnail": "https://img.youtube.com/vi/LlDa1EAemhg/maxresdefault.jpg",
+      "views": "3.1M",
+      "duration": "0:54",
+      "channel": "BattleGrounds",
+      "url": "https://www.youtube.com/watch?v=LlDa1EAemhg",
+      "date": "2 weeks ago"
+    },
+    {
+      "id": 8,
+      "title": "Valorant Highlights 🔫",
+      "thumbnail": "https://img.youtube.com/vi/mfBoy9PyqR8/maxresdefault.jpg",
+      "views": "1.9M",
+      "duration": "0:57",
+      "channel": "VLTClips",
+      "url": "https://www.youtube.com/watch?v=mfBoy9PyqR8",
+      "date": "3 weeks ago"
+    },
+    {
+      "id": 9,
+      "title": "Roblox Obby Challenge 🧱",
+      "thumbnail": "https://img.youtube.com/vi/mHR47Z5Nh3A/maxresdefault.jpg",
+      "views": "950K",
+      "duration": "0:46",
+      "channel": "RBLXFun",
+      "url": "https://www.youtube.com/watch?v=mHR47Z5Nh3A",
+      "date": "1 month ago"
+    },
+    {
+      "id": 10,
+      "title": "Horror Game That Broke Me 😨",
+      "thumbnail": "https://img.youtube.com/vi/NWStQujO5sI/maxresdefault.jpg",
+      "views": "1.4M",
+      "duration": "0:55",
+      "channel": "ScaryZone",
+      "url": "https://www.youtube.com/watch?v=NWStQujO5sI",
+      "date": "1 week ago"
+    },
+    {
+      "id": 11,
+      "title": "Among Us in Real Life! 🔍",
+      "thumbnail": "https://img.youtube.com/vi/UHTQucdZWrM/maxresdefault.jpg",
+      "views": "2.5M",
+      "duration": "0:48",
+      "channel": "SusCrew",
+      "url": "https://www.youtube.com/watch?v=UHTQucdZWrM",
+      "date": "4 days ago"
+    },
+    {
+      "id": 12,
+      "title": "Best Game Engines of 2025 💻",
+      "thumbnail": "https://img.youtube.com/vi/ss6u3tRlegM/maxresdefault.jpg",
+      "views": "620K",
+      "duration": "0:59",
+      "channel": "DevWorld",
+      "url": "https://www.youtube.com/watch?v=ss6u3tRlegM",
+      "date": "2 months ago"
+    },
+    {
+      "id": 13,
+      "title": "Unreal Engine 5 Demo 😍",
+      "thumbnail": "https://img.youtube.com/vi/wDLV52wMFXc/maxresdefault.jpg",
+      "views": "3.9M",
+      "duration": "1:02",
+      "channel": "GameDevPro",
+      "url": "https://www.youtube.com/watch?v=wDLV52wMFXc",
+      "date": "1 month ago"
+    },
+    {
+      "id": 14,
+      "title": "Super Mario Speedrun Record 🏁",
+      "thumbnail": "https://img.youtube.com/vi/wQmkaEZeVSk/maxresdefault.jpg",
+      "views": "880K",
+      "duration": "0:43",
+      "channel": "RetroZone",
+      "url": "https://www.youtube.com/watch?v=wQmkaEZeVSk",
+      "date": "3 weeks ago"
+    },
+    {
+      "id": 15,
+      "title": "Most Realistic FPS Ever 🎯",
+      "thumbnail": "https://img.youtube.com/vi/na6MIKatjak/maxresdefault.jpg",
+      "views": "4.1M",
+      "duration": "0:55",
+      "channel": "FPSMaster",
+      "url": "https://www.youtube.com/shorts/na6MIKatjak",
+      "date": "2 days ago"
+    }
+  ],
+
+"news": [
+  {
+    "id": 1,
+    "title": "Apple introduces the iPhone 17 with AI-powered camera",
+    "thumbnail": "https://img.youtube.com/vi/_-AS5DtDeqs/maxresdefault.jpg",
+    "views": "1.2M",
+    "channel": "Tech Insider",
+    "published": "2 days ago",
+    "url": "http://youtube.com/watch?v=_-AS5DtDeqs"
+  },
+  {
+    "id": 2,
+    "title": "NASA announces new mission to explore Mars in 2030",
+    "thumbnail": "https://img.youtube.com/vi/PPQ29WRT-rU/maxresdefault.jpg",
+    "views": "980K",
+    "channel": "Space Daily",
+    "published": "5 days ago",
+    "url": "https://www.youtube.com/watch?v=PPQ29WRT-rU"
+  },
+  {
+    "id": 3,
+    "title": "Google unveils next-gen quantum computer",
+    "thumbnail": "https://img.youtube.com/vi/61uvXxbhuzU/maxresdefault.jpg",
+    "views": "720K",
+    "channel": "Tech World",
+    "published": "1 week ago",
+    "url": "https://www.youtube.com/watch?v=61uvXxbhuzU"
+  },
+  {
+    "id": 4,
+    "title": "Electric cars to dominate by 2035, says new report",
+    "thumbnail": "https://img.youtube.com/vi/yoIIaN_8glc/maxresdefault.jpg",
+    "views": "610K",
+    "channel": "Future Mobility",
+    "published": "3 days ago",
+    "url": "https://www.youtube.com/watch?v=yoIIaN_8glc"
+  },
+  {
+    "id": 5,
+    "title": "UN warns about global warming impacts on food supply",
+    "thumbnail": "https://img.youtube.com/vi/s7F44tlFOP4/maxresdefault.jpg",
+    "views": "890K",
+    "channel": "Global News",
+    "published": "1 week ago",
+    "url": "https://www.youtube.com/watch?v=s7F44tlFOP4"
+  },
+  {
+    "id": 6,
+    "title": "Microsoft launches Copilot Pro for developers",
+    "thumbnail": "https://img.youtube.com/vi/NIgrGqmoeHs/maxresdefault.jpg",
+    "views": "1M",
+    "channel": "Dev Weekly",
+    "published": "2 days ago",
+    "url": "https://www.youtube.com/watch?v=NIgrGqmoeHs"
+  },
+  {
+    "id": 7,
+    "title": "AI replaces traditional translation tools in Europe",
+    "thumbnail": "https://img.youtube.com/vi/pwOxlpGYJAY/maxresdefault.jpg",
+    "views": "450K",
+    "channel": "AI Trends",
+    "published": "4 days ago",
+    "url": "https://www.youtube.com/watch?v=pwOxlpGYJAY"
+  },
+  {
+    "id": 8,
+    "title": "Bitcoin hits record high at $100,000",
+    "thumbnail": "https://img.youtube.com/vi/XzNyY8g02xE/maxresdefault.jpg",
+    "views": "2.3M",
+    "channel": "Crypto Journal",
+    "published": "3 days ago",
+    "url": "https://www.youtube.com/watch?v=XzNyY8g02xE"
+  },
+  {
+    "id": 9,
+    "title": "Netflix to release 50 new original movies in 2026",
+    "thumbnail": "https://img.youtube.com/vi/I7AuqSL7bFo/maxresdefault.jpg",
+    "views": "730K",
+    "channel": "Film Updates",
+    "published": "6 days ago",
+    "url": "https://www.youtube.com/watch?v=I7AuqSL7bFo"
+  },
+  {
+    "id": 10,
+    "title": "Tesla reveals Cybertruck 2.0 with improved design",
+    "thumbnail": "https://img.youtube.com/vi/xTH3Nm_Ca1g/maxresdefault.jpg",
+    "views": "1.1M",
+    "channel": "Auto News",
+    "published": "1 week ago",
+    "url": "https://www.youtube.com/watch?v=xTH3Nm_Ca1g"
+  },
+  {
+    "id": 11,
+    "title": "Olympics 2028 to introduce eSports as official category",
+    "thumbnail": "https://img.youtube.com/vi/FOXV888G4t4/maxresdefault.jpg",
+    "views": "650K",
+    "channel": "Sports Daily",
+    "published": "2 weeks ago",
+    "url": "https://www.youtube.com/watch?v=FOXV888G4t4"
+  },
+  {
+    "id": 12,
+    "title": "Amazon starts drone delivery service in 5 new cities",
+    "thumbnail": "https://img.youtube.com/vi/vtRTrwojraM/maxresdefault.jpg",
+    "views": "530K",
+    "channel": "Business Insider",
+    "published": "4 days ago",
+    "url": "https://www.youtube.com/watch?v=vtRTrwojraM"
+  },
+  {
+    "id": 13,
+    "title": "World’s first flying car receives safety approval",
+    "thumbnail": "https://img.youtube.com/vi/EsamNoYf3Fg/maxresdefault.jpg",
+    "views": "970K",
+    "channel": "Future Tech",
+    "published": "5 days ago",
+    "url": "https://www.youtube.com/watch?v=EsamNoYf3Fg"
+  },
+  {
+    "id": 14,
+    "title": "Meta launches 3D avatars for VR meetings",
+    "thumbnail": "https://img.youtube.com/vi/l_QruJ0Kv9U/maxresdefault.jpg",
+    "views": "440K",
+    "channel": "VR World",
+    "published": "1 week ago",
+    "url": "https://www.youtube.com/watch?v=l_QruJ0Kv9U"
+  },
+  {
+    "id": 15,
+    "title": "China builds world’s largest solar power plant",
+    "thumbnail": "https://img.youtube.com/vi/YCQ7MAzbaI0/maxresdefault.jpg",
+    "views": "820K",
+    "channel": "Energy Today",
+    "published": "3 days ago",
+    "url": "https://www.youtube.com/watch?v=YCQ7MAzbaI0"
+  }
+],
+"sport": [
+  {
+    "id": 1,
+    "title": "Top Football Goals of 2025 ⚽🔥",
+    "thumbnail": "https://img.youtube.com/vi/vGxP5y9mFqE/maxresdefault.jpg",
+    "views": "3.2M",
+    "channel": "SportZone",
+    "published": "2 weeks ago"
+  },
+  {
+    "id": 2,
+    "title": "NBA Best Dunks and Highlights 2025 🏀",
+    "thumbnail": "https://img.youtube.com/vi/TYg6gJfJ2mI/maxresdefault.jpg",
+    "views": "2.8M",
+    "channel": "HoopsWorld",
+    "published": "1 month ago"
+  },
+  {
+    "id": 3,
+    "title": "Top 10 Fastest Goals in Football History ⚡",
+    "thumbnail": "https://img.youtube.com/vi/y3qkMYoY5tw/maxresdefault.jpg",
+    "views": "4.5M",
+    "channel": "GoalMaster",
+    "published": "3 weeks ago"
+  },
+  {
+    "id": 4,
+    "title": "Cristiano Ronaldo vs Lionel Messi 2025 🔥",
+    "thumbnail": "https://img.youtube.com/vi/o4kFfVPHjqY/maxresdefault.jpg",
+    "views": "5.9M",
+    "channel": "Legendary Sports",
+    "published": "1 week ago"
+  },
+  {
+    "id": 5,
+    "title": "Top 20 Tennis Shots You Won’t Believe 🎾",
+    "thumbnail": "https://img.youtube.com/vi/RB9L4ZsVtNc/maxresdefault.jpg",
+    "views": "1.9M",
+    "channel": "CourtStars",
+    "published": "1 month ago"
+  },
+  {
+    "id": 6,
+    "title": "The Evolution of the Olympic Games 🏅",
+    "thumbnail": "https://img.youtube.com/vi/QS0V6Aq7saw/maxresdefault.jpg",
+    "views": "890K",
+    "channel": "History of Sports",
+    "published": "2 months ago"
+  },
+  {
+    "id": 7,
+    "title": "Top MMA Knockouts 2025 🥊",
+    "thumbnail": "https://img.youtube.com/vi/azQXbP1Txsw/maxresdefault.jpg",
+    "views": "3.6M",
+    "channel": "FightZone",
+    "published": "3 weeks ago"
+  },
+  {
+    "id": 8,
+    "title": "F1 Grand Prix Highlights 2025 🏎️",
+    "thumbnail": "https://img.youtube.com/vi/FV0Z8WvPcw8/maxresdefault.jpg",
+    "views": "2.1M",
+    "channel": "Racing World",
+    "published": "4 weeks ago"
+  },
+  {
+    "id": 9,
+    "title": "Epic Volleyball Rallies You Must See 🏐",
+    "thumbnail": "https://img.youtube.com/vi/UX5pGkmnO5k/maxresdefault.jpg",
+    "views": "1.5M",
+    "channel": "VolleyStars",
+    "published": "1 month ago"
+  },
+  {
+    "id": 10,
+    "title": "Top Gymnastics Performances 2025 🤸‍♀️",
+    "thumbnail": "https://img.youtube.com/vi/DfWqNnM4qNc/maxresdefault.jpg",
+    "views": "970K",
+    "channel": "Athletic Spirit",
+    "published": "2 weeks ago"
+  },
+  {
+    "id": 11,
+    "title": "Best Boxing Moments of All Time 🥊💥",
+    "thumbnail": "https://img.youtube.com/vi/X9eE0dY5MAs/maxresdefault.jpg",
+    "views": "4.1M",
+    "channel": "Boxing Legends",
+    "published": "3 weeks ago"
+  },
+  {
+    "id": 12,
+    "title": "Top 10 Penalty Saves 2025 🧤",
+    "thumbnail": "https://img.youtube.com/vi/tcZmv8tD0QY/maxresdefault.jpg",
+    "views": "1.8M",
+    "channel": "Goalkeeper Hub",
+    "published": "1 month ago"
+  },
+  {
+    "id": 13,
+    "title": "Incredible Skateboarding Tricks 2025 🛹",
+    "thumbnail": "https://img.youtube.com/vi/j2wJ8gLtfOE/maxresdefault.jpg",
+    "views": "1.2M",
+    "channel": "SkateWorld",
+    "published": "2 weeks ago"
+  },
+  {
+    "id": 14,
+    "title": "Top Esports Tournaments 2025 🎮",
+    "thumbnail": "https://img.youtube.com/vi/eIYQK1dfRt8/maxresdefault.jpg",
+    "views": "2.4M",
+    "channel": "GameArena",
+    "published": "1 week ago"
+  },
+  {
+    "id": 15,
+    "title": "Most Emotional Moments in Sports 😢🏆",
+    "thumbnail": "https://img.youtube.com/vi/FbT8wKfRtXg/maxresdefault.jpg",
+    "views": "5.3M",
+    "channel": "SportStories",
+    "published": "2 months ago"
+  }
+],
+  "fashion": [
+    {
+      "id": 1,
+      "title": "Top Streetwear Trends 2025 👕",
+      "thumbnail": "https://img.youtube.com/vi/U3eK8qWjVvE/maxresdefault.jpg",
+      "views": "850K",
+      "channel": "StyleHub",
+      "published": "1 month ago"
+    },
+    {
+      "id": 2,
+      "title": "How to Style Oversized Clothes 👖",
+      "thumbnail": "https://img.youtube.com/vi/dvRdz0Z5EBU/maxresdefault.jpg",
+      "views": "620K",
+      "channel": "Fashion Daily",
+      "published": "2 weeks ago"
+    },
+    {
+      "id": 3,
+      "title": "Men’s Minimalist Wardrobe Guide 2025 👔",
+      "thumbnail": "https://img.youtube.com/vi/V5UpyBAHdJo/maxresdefault.jpg",
+      "views": "910K",
+      "channel": "GentleLook",
+      "published": "3 weeks ago"
+    },
+    {
+      "id": 4,
+      "title": "Top 10 Women’s Street Fashion Looks 💃",
+      "thumbnail": "https://img.youtube.com/vi/Wf6rZXxPOkg/maxresdefault.jpg",
+      "views": "1.1M",
+      "channel": "GlamVibe",
+      "published": "1 month ago"
+    },
+    {
+      "id": 5,
+      "title": "Luxury Fashion Show Highlights 2025 ✨",
+      "thumbnail": "https://img.youtube.com/vi/qJt8VwG1lPg/maxresdefault.jpg",
+      "views": "2.3M",
+      "channel": "Vogue Runway",
+      "published": "3 weeks ago"
+    },
+    {
+      "id": 6,
+      "title": "DIY Fashion Hacks You Must Try 👗",
+      "thumbnail": "https://img.youtube.com/vi/0JbU-3pqg9Q/maxresdefault.jpg",
+      "views": "1.4M",
+      "channel": "Creative Closet",
+      "published": "2 months ago"
+    },
+    {
+      "id": 7,
+      "title": "How to Dress Like a Model in 2025 👠",
+      "thumbnail": "https://img.youtube.com/vi/bHnPzB6hI4I/maxresdefault.jpg",
+      "views": "950K",
+      "channel": "TrendyWalk",
+      "published": "4 weeks ago"
+    },
+    {
+      "id": 8,
+      "title": "Top 5 Fashion Accessories You Need 🕶️",
+      "thumbnail": "https://img.youtube.com/vi/nB4fW2zxslQ/maxresdefault.jpg",
+      "views": "820K",
+      "channel": "Fashion Fix",
+      "published": "1 month ago"
+    },
+    {
+      "id": 9,
+      "title": "Outfit Ideas for Every Season 2025 🍂❄️🌸☀️",
+      "thumbnail": "https://img.youtube.com/vi/8V9tA2RYC6g/maxresdefault.jpg",
+      "views": "1.6M",
+      "channel": "StyleYear",
+      "published": "1 month ago"
+    },
+    {
+      "id": 10,
+      "title": "Top 10 Sneaker Styles of 2025 👟",
+      "thumbnail": "https://img.youtube.com/vi/3EZwR6CXfJ4/maxresdefault.jpg",
+      "views": "1.9M",
+      "channel": "KickZone",
+      "published": "2 weeks ago"
+    },
+    {
+      "id": 11,
+      "title": "Retro Fashion Comeback: 90s Style 🕺",
+      "thumbnail": "https://img.youtube.com/vi/NDm3Wk7cBl0/maxresdefault.jpg",
+      "views": "880K",
+      "channel": "Throwback Trends",
+      "published": "3 months ago"
+    },
+    {
+      "id": 12,
+      "title": "Best Outfits for College Students 2025 🎒",
+      "thumbnail": "https://img.youtube.com/vi/L9U6w4V1VbY/maxresdefault.jpg",
+      "views": "1.2M",
+      "channel": "CampusStyle",
+      "published": "1 month ago"
+    },
+    {
+      "id": 13,
+      "title": "How to Layer Clothes Like a Pro 🧥",
+      "thumbnail": "https://img.youtube.com/vi/ObkQ4_YGbK4/maxresdefault.jpg",
+      "views": "760K",
+      "channel": "LookSharp",
+      "published": "2 weeks ago"
+    },
+    {
+      "id": 14,
+      "title": "Red Carpet Outfits You Must See 2025 🌟",
+      "thumbnail": "https://img.youtube.com/vi/Kj4X4Bf6bMw/maxresdefault.jpg",
+      "views": "2.7M",
+      "channel": "GlamZone",
+      "published": "1 week ago"
+    },
+    {
+      "id": 15,
+      "title": "Eco-Friendly Fashion Brands You Should Know 🌿",
+      "thumbnail": "https://img.youtube.com/vi/Qv4Nj4g6rWI/maxresdefault.jpg",
+      "views": "1.3M",
+      "channel": "GreenStyle",
+      "published": "1 month ago"
+    }
+  ],
+
+  "courses": [
+  {
+    "id": 1,
+    "title": "React JS Full Course 2025 - Build Modern Web Apps",
+    "thumbnail": "https://img.youtube.com/vi/dCLhUialKPQ/maxresdefault.jpg",
+    "views": "1.9M",
+    "channel": "CodeMaster",
+    "published": "1 month ago",
+    "url": "https://www.youtube.com/watch?v=dCLhUialKPQ"
+  },
+  {
+    "id": 2,
+    "title": "Python Programming for Beginners - Step by Step",
+    "thumbnail": "https://img.youtube.com/vi/K5KVEU3aaeQ/maxresdefault.jpg",
+    "views": "2.5M",
+    "channel": "Tech Academy",
+    "published": "2 months ago",
+    "url": "https://www.youtube.com/watch?v=K5KVEU3aaeQ"
+  },
+  {
+    "id": 3,
+    "title": "HTML & CSS Crash Course - Build Your First Website",
+    "thumbnail": "https://img.youtube.com/vi/qz0aGYrrlhU-EE/maxresdefault.jpg",
+    "views": "1.3M",
+    "channel": "WebDev Simplified",
+    "published": "3 weeks ago",
+    "url": "https://www.youtube.com/watch?v=qz0aGYrrlhU"
+  },
+  {
+    "id": 4,
+    "title": "JavaScript Mastery - Learn Modern JS (ES6+)",
+    "thumbnail": "https://img.youtube.com/vi/NCwa_xi0Uuc/maxresdefault.jpg",
+    "views": "1.7M",
+    "channel": "Dev World",
+    "published": "1 month ago",
+    "url": "https://www.youtube.com/watch?v=NCwa_xi0Uuc"
+  },
+  {
+    "id": 5,
+    "title": "Complete Node.js Course - Backend Development",
+    "thumbnail": "https://img.youtube.com/vi/T55Kb8rrH1g/maxresdefault.jpg",
+    "views": "980K",
+    "channel": "Programming Hub",
+    "published": "2 months ago",
+    "url": "https://www.youtube.com/watch?v=T55Kb8rrH1g&list=PLbtI3_MArDOkXRLxdMt1NOMtCS-84ibHH"
+  },
+  {
+    "id": 6,
+    "title": "Learn Tailwind CSS 2025 - Modern Styling Framework",
+    "thumbnail": "https://img.youtube.com/vi/dFgzHOX84xQ/maxresdefault.jpg",
+    "views": "860K",
+    "channel": "DesignCode",
+    "published": "3 weeks ago",
+    "url": "https://www.youtube.com/watch?v=dFgzHOX84xQ"
+  },
+  {
+    "id": 7,
+    "title": "Full-Stack Web Development Course (MERN Stack)",
+    "thumbnail": "https://img.youtube.com/vi/7CqJlxBYj-M/maxresdefault.jpg",
+    "views": "1.6M",
+    "channel": "CodeWithMe",
+    "published": "1 month ago",
+    "url": "https://www.youtube.com/watch?v=7CqJlxBYj-M"
+  },
+  {
+    "id": 8,
+    "title": "Artificial Intelligence for Beginners",
+    "thumbnail": "https://img.youtube.com/vi/JMUxmLyrhSk/maxresdefault.jpg",
+    "views": "2M",
+    "channel": "AI Explained",
+    "published": "2 weeks ago",
+    "url": "https://www.youtube.com/watch?v=JMUxmLyrhSk"
+  },
+  {
+    "id": 9,
+    "title": "Learn Figma - UI/UX Design from Scratch",
+    "thumbnail": "https://img.youtube.com/vi/FTFaQWZBqQ8/maxresdefault.jpg",
+    "views": "1.1M",
+    "channel": "DesignWithUs",
+    "published": "1 month ago",
+    "url": "https://www.youtube.com/watch?v=FTFaQWZBqQ8"
+  },
+  {
+    "id": 10,
+    "title": "Cybersecurity Basics 2025 - Protect Your Data",
+    "thumbnail": "https://img.youtube.com/vi/7yBXvUJk0xY/maxresdefault.jpg",
+    "views": "940K",
+    "channel": "CyberTech",
+    "published": "3 weeks ago",
+    "url": "https://www.youtube.com/watch?v=7yBXvUJk0xY"
+  },
+  {
+    "id": 11,
+    "title": "Learn SQL in 1 Hour - Database Crash Course",
+    "thumbnail": "https://img.youtube.com/vi/27axs9dO7AE/maxresdefault.jpg",
+    "views": "1.3M",
+    "channel": "TechSimplify",
+    "published": "2 months ago",
+    "url": "https://www.youtube.com/watch?v=27axs9dO7AE"
+  },
+  {
+    "id": 12,
+    "title": "C++ for Absolute Beginners - Coding Essentials",
+    "thumbnail": "https://img.youtube.com/vi/vLnPwxZdW4Y/maxresdefault.jpg",
+    "views": "770K",
+    "channel": "LearnFast",
+    "published": "1 month ago",
+    "url": "https://www.youtube.com/watch?v=vLnPwxZdW4Y"
+  },
+  {
+    "id": 13,
+    "title": "Master Git & GitHub - Version Control in 2025",
+    "thumbnail": "https://img.youtube.com/vi/RGOj5yH7evk/maxresdefault.jpg",
+    "views": "880K",
+    "channel": "CodeLab",
+    "published": "4 weeks ago",
+    "url": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+  },
+  {
+    "id": 14,
+    "title": "Build a Portfolio Website Using React & Tailwind",
+    "thumbnail": "https://img.youtube.com/vi/8sXRyHI3bLw/maxresdefault.jpg",
+    "views": "1.5M",
+    "channel": "FrontendPro",
+    "published": "2 weeks ago",
+    "url": "https://www.youtube.com/watch?v=8sXRyHI3bLw"
+  },
+  {
+    "id": 15,
+    "title": "Mobile App Development with Flutter - 2025 Guide",
+    "thumbnail": "https://img.youtube.com/vi/VPvVD8t02U8/maxresdefault.jpg",
+    "views": "1.9M",
+    "channel": "DevX Academy",
+    "published": "1 month ago",
+    "url": "https://www.youtube.com/watch?v=VPvVD8t02U8"
+  }
+]
+}
